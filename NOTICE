@@ -1,0 +1,6 @@
+TLD InterloperHUDPro macOS metadata adapter
+Copyright 2026 zkundukhov. Apache-2.0.
+InterloperHUDPro belongs to EtherSystem. No upstream source or DLL is included,
+and this patch-tool license grants no rights to upstream material.
+Shared patch tooling is also used in tld-melonloader-arm64-fix.
+AI-assisted implementation; human-reported gameplay testing.
