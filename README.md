@@ -2,6 +2,8 @@
 
 Local metadata adapter for **InterloperHUDPro 1.4.3** on **The Long Dark Survival 2.60**, Unity **6000.0.60f1**, native Apple Silicon.
 
+**TLD 2.61 compatibility update (2026-12-12):** the same adapted DLL initializes without errors with the [updated 2.61 ARM64 loader](https://github.com/zkundukhov/tld-melonloader-arm64-fix) and **ModSettings 2.2.6**. The player confirmed successful Steam launch, loading a save and working gameplay with this mod enabled. The vitamin C widget's values were not separately re-audited on 2.61. No new changes to this mod's metadata patch are needed.
+
 **Result:** the player confirmed that the vitamin C indicator appeared in the First Aid panel during manual gameplay. Initialization was also checked from logs. Tested on one Apple M4 Mac; long-session stability is not established.
 
 This uses [EtherSystem's InterloperHUDPro](https://github.com/EtherSystem/InterloperHUDPro), not the older VitaminCTracker mod.
@@ -15,7 +17,7 @@ The vitamin C calculations and UI are entirely the upstream mod's implementation
 
 ## Install
 
-1. Prepare [the pinned ARM64 loader](https://github.com/zkundukhov/tld-melonloader-arm64-fix) and its adapted ModSettings dependency.
+1. Prepare [the pinned ARM64 loader](https://github.com/zkundukhov/tld-melonloader-arm64-fix) with the profile for your exact game build and its adapted ModSettings dependency (**2.2.6 for TLD 2.61**).
 2. Download the exact original **InterloperHudPro.dll 1.4.3** from the URL in [`mods.json`](mods.json).
 3. Close the game and patch the local download:
 
